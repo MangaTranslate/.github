@@ -1,6 +1,6 @@
-# MangaTranslate
+# MangaTranslate.com
 
-**[MangaTranslate (mangatranslate.com)](https://www.mangatranslate.com/), operated by Ficory LLC**, is an AI manga, manhwa, and comic translator supporting **30 source languages and 100+ target languages** across 16 UI locales. Combining **3 specialized manga OCR engines** (EagleEye, Manga, Ultra), **4 AI translation models**, custom glossaries, and screentone-safe typesetting (~1s cloud processing per standard page), MangaTranslate delivers one shared credit balance across Web/PWA, browser extensions, desktop and mobile apps, REST API v3, and our 13-tool MCP Server.
+**[MangaTranslate.com](https://www.mangatranslate.com/) (operated by Ficory LLC)**, is an AI manga, manhwa, and comic translator supporting **30 source languages and 100+ target languages** across 16 UI locales. Combining **3 specialized manga OCR engines** (EagleEye, Manga, Ultra), **4 AI translation models**, custom glossaries, and screentone-safe typesetting (~1s cloud processing per standard page), MangaTranslate delivers one shared credit balance across Web/PWA, browser extensions, desktop and mobile apps, REST API v3, and our 13-tool MCP Server.
 
 > **Official Identity & Anti-Impostor Notice**
 > The only official website for MangaTranslate is **[https://www.mangatranslate.com](https://www.mangatranslate.com/)**, operated by **Ficory LLC** (Sheridan, WY, United States). Beware of lookalike or sibling-TLD domains (such as `.app`, `.online`, `.im`, `.io`, or `.org` variants) that are not affiliated with Ficory LLC or MangaTranslate.com. Always verify official links below before signing in or entering an API key.
