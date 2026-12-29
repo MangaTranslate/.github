@@ -5,11 +5,13 @@
 > **Official Identity & Anti-Impostor Notice**
 > The only official website for MangaTranslate is **[https://www.mangatranslate.com](https://www.mangatranslate.com/)**, operated by **Ficory LLC** (Sheridan, WY, United States). Beware of lookalike or sibling-TLD domains (such as `.app`, `.online`, `.im`, `.io`, or `.org` variants) that are not affiliated with Ficory LLC or MangaTranslate.com. Always verify official links below before signing in or entering an API key.
 
-## Official Repositories
+## Official Repositories & Open-Source Packages
 
-| Repository | Description | Documentation |
+| Repository | Description | Packages & Archives |
 | :--- | :--- | :--- |
-| [**`mangatranslate-mcp`**](https://github.com/MangaTranslate/mangatranslate-mcp) | Official documentation, client configurations, `AGENTS.md`, and starter templates for the stateless 13-tool Streamable HTTP MCP Server (`https://www.mangatranslate.com/api/v3/mcp`) & REST API v3 for Claude Code, Codex, Cursor, and VS Code | [MCP Server Docs](https://www.mangatranslate.com/developers/mcp/) · [REST API v3](https://www.mangatranslate.com/api-examples/) |
+| [**`mangatranslate-mcp`**](https://github.com/MangaTranslate/mangatranslate-mcp) | Zero-dependency CLI, stdio-to-Streamable-HTTP bridge, `AGENTS.md`, and starter templates for the stateless 13-tool MCP Server (`https://www.mangatranslate.com/api/v3/mcp`) & REST API v3 (MIT) | [npm (`mangatranslate-mcp`)](https://www.npmjs.com/package/mangatranslate-mcp) · [Docker Hub (`mangatranslate/mangatranslate-mcp`)](https://hub.docker.com/r/mangatranslate/mangatranslate-mcp) · [MCP Docs](https://www.mangatranslate.com/developers/mcp/) |
+| [**`manga-ocr-bench`**](https://github.com/MangaTranslate/manga-ocr-bench) | Open, copyright-free multilingual single-page OCR benchmark (24 CC0-1.0 plates + 6-page PD archival supplement) & zero-dependency NFKC CLI (MIT code / CC0-1.0 data) | [PyPI (`manga-ocr-bench`)](https://pypi.org/project/manga-ocr-bench/) · [Hugging Face Dataset](https://huggingface.co/datasets/MangaTranslate/manga-ocr-bench) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25723340) |
+| [**`comic-loc-eval`**](https://github.com/MangaTranslate/comic-loc-eval) | Standalone offline MIT evaluation & Document v5 validation toolkit for multimodal comic, manga, and webtoon localization | [PyPI (`comic-loc-eval`)](https://pypi.org/project/comic-loc-eval/) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25723376) · [Preprint DOI](https://doi.org/10.5281/zenodo.25724001) |
 
 ## Official Platforms & Downloads
 
